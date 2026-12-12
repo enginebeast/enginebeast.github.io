@@ -266,6 +266,9 @@ whitelist:
 #  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
 #  - <base_path>/categories/my-awesome-category/index.html ~> path: /categories/
 #  - <base_path>/my-awesome-category/index.html ~> path: /
+vision_archive:
+  type: liquid
+  path: /vision_project/
 car_archive:
   type: liquid
   path: /car_project/
