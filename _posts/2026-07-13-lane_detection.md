@@ -1,7 +1,7 @@
 ---
 title: "Lane Detection with Open CV"
 categories:
-  - car_project
+  - vision_project
 ---
 
 ## Introduction
