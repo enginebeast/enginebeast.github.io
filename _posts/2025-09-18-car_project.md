@@ -2,7 +2,7 @@
 title: Car project
 comments: false
 ---
-[Introduction : Car Project](intro_car)
+- [Introduction : Car Project](intro_car)
 
 ## Building an Arduino RC car
 
