@@ -2,8 +2,7 @@
 title: Car project
 comments: false
 ---
-
-Actually, my original goal was to create the autonomous mini forklift to be applied to an automated factory. But, I realized that my skills and knowleges are insufficient for such the project. So, I decided to start with an arduino-based simpler RC car project. 
+[Introduction : Car Project](intro_car)
 
 ## Building an Arduino RC car
 
